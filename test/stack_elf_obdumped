@@ -1,0 +1,14 @@
+
+stack.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:	00010137          	lui	sp,0x10
+   4:	de810113          	addi	sp,sp,-536 # fde8 <__global_pointer$+0xe5d4>
+   8:	07b00293          	li	t0,123
+   c:	00512023          	sw	t0,0(sp)
+
+00000010 <loop>:
+  10:	00000063          	beqz	zero,10 <loop>
